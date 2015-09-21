@@ -1,17 +1,17 @@
 
 # Introduktion till projektet Gothia Forum Actors 
-Nedan f?ljer en beskrivning av projektet Gothia Actor som har utf?rts av VGR IT ?t Gothia Forum. 
+Nedan följer en beskrivning av projektet Gothia Actor som har utförts av VGR IT åt Gothia Forum. 
 
-Projektet Gothia Forum Actors ?r det projekt som utvecklat mjukvaran bakom siten http://www.gothiaforum.com.
+Projektet Gothia Forum Actors är det projekt som utvecklat mjukvaran bakom siten http://www.gothiaforum.com.
 
-Systemet ?r byggt enligt ?ppna Programs Referensarkitekturens, f?r mer om den se [Introduktion till Referensarkitektur](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_RA )
+Systemet är byggt enligt Öppna Programs Referensarkitekturens, för mer om den se [Introduktion till Referensarkitektur](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Introduktion_till_RA )
 
-# Inneh?ll 
+# Innehåll 
 
 * Introduktion till projektet Gothia Forum Actors 
-* Inneh?ll 
-* Detta ?r Gothia Forum 
-* Vad ?r en akt?r? 
+* Innehåll 
+* Detta är Gothia Forum 
+* Vad är en aktör? 
 * Portlettar 
  * Actors Search 
  * Actors Search thin client 
@@ -21,127 +21,127 @@ Systemet ?r byggt enligt ?ppna Programs Referensarkitekturens, f?r mer om den se
  * Show Similar Actors 
  * Settings 
 * Arkitektur av Gothia Actors 
- * S?ktj?nsten och Workflow 
+ * Söktjänsten och Workflow 
   * Solr 
   * Kaleo 
- * En akt?rs uppbyggnad 
+ * En aktörs uppbyggnad 
 * Artiklar, strukturer och mallar i Liferay 
-* Instruktioner f?r att s?tta upp Gothia Actros 
- * S?tta upp Liferay med Tomcat 
+* Instruktioner för att sätta upp Gothia Actros 
+ * Sätta upp Liferay med Tomcat 
  * Bygga Gothia Actors 
- * Produktionss?tta Portlets 
- * ?vrigt  
+ * Produktionssätta Portlets 
+ * Övrigt  
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/gothiaforum-site.png)
 
-# Detta ?r Gothia Forum 
+# Detta är Gothia Forum 
 
-Gothia Forum har kommit till f?r att underl?tta och driva det kliniska forskningssamarbetet mellan sjukv?rd, akademi och forskningsf?retag i V?stra G?taland. Vi vill i och med denna tj?nst bygga upp en virtuell m?tesplats och resurs f?r alla som arbetar med klinisk forskning.
+Gothia Forum har kommit till för att underlätta och driva det kliniska forskningssamarbetet mellan sjukvård, akademi och forskningsföretag i Västra Götaland. Vi vill i och med denna tjänst bygga upp en virtuell mötesplats och resurs för alla som arbetar med klinisk forskning.
 
-Gothia Forum ?r en m?tesplats och en frivillig resurs f?r alla som arbetar med klinisk forskning i regionen. Forskare inom V?stra G?talandsregionen samt svenska och utl?ndska forskningsf?retag kan v?nda sig till oss. Ett centralt begrepp i Gothia Forum ?r `akt?rer`. Se f?rklaring nedan ang?ende vad som menas med en `akt?r`.
+Gothia Forum är en mötesplats och en frivillig resurs för alla som arbetar med klinisk forskning i regionen. Forskare inom Västra Götalandsregionen samt svenska och utländska forskningsföretag kan vända sig till oss. Ett centralt begrepp i Gothia Forum är `aktörer`. Se förklaring nedan angående vad som menas med en `aktör`.
 
-*Vi ger service inom fyra omr?den:*
+*Vi ger service inom fyra områden:*
 
   * Information
 
-En viktig del av Gothia Forums verksamhet ?r att samla och sprida information om p?g?ende klinisk forskning inom VGR. Vi vill ocks? sprida kunskap om utbudet av resurser f?r den kliniska forskningen som finns inom regionen och inom v?ra samarbetsorganisationer och f?retag.
+En viktig del av Gothia Forums verksamhet är att samla och sprida information om pågående klinisk forskning inom VGR. Vi vill också sprida kunskap om utbudet av resurser för den kliniska forskningen som finns inom regionen och inom våra samarbetsorganisationer och företag.
 
-  * Kvalitetsst?d
+  * Kvalitetsstöd
 
-Gothia Forum vill verka f?r god kvalitet inom en kliniska forskningen och d?rf?r arbetar vi f?r att samordna resurser f?r kvalitetskontroll. Dessutom erbjuder Gothia Forum i samarbete med l?kemedelsindustrin utbildningar inom GCP och deltar i utvecklingen av nya utbildningar.
+Gothia Forum vill verka för god kvalitet inom en kliniska forskningen och därför arbetar vi för att samordna resurser för kvalitetskontroll. Dessutom erbjuder Gothia Forum i samarbete med läkemedelsindustrin utbildningar inom GCP och deltar i utvecklingen av nya utbildningar.
 
-  * Projektst?d
+  * Projektstöd
 
-Genom Gothia Forum kan du f? kontakter som kan hj?lpa till med formaliteterna kring din forskning. Det kan handla om att uppr?tta forskningskontrakt och ans?kningar av olika slag. Vi kan ocks? erbjuda hj?lp att hitta pr?vare inom olika discipliner och patienter via olika databaser inom VGR.
+Genom Gothia Forum kan du få kontakter som kan hjälpa till med formaliteterna kring din forskning. Det kan handla om att upprätta forskningskontrakt och ansökningar av olika slag. Vi kan också erbjuda hjälp att hitta prövare inom olika discipliner och patienter via olika databaser inom VGR.
 
   * Strategisk utveckling
 
-Den kliniska forskningen i V?stra G?talandsregionen ?r beroende av att det sker en kontinuerlig utveckling av de resurser som beh?vs f?r forskningen. F?r att Sverige och VGR skall kunna h?lla en fortsatt internationell h?g standard ?r den utvecklingen sker i samarbete med alla inblandade akt?rer. Gothia Forum har m?jlighet att identifiera, besluta och genomf?ra strategiska utvecklingsinsatser.
+Den kliniska forskningen i Västra Götalandsregionen är beroende av att det sker en kontinuerlig utveckling av de resurser som behövs för forskningen. För att Sverige och VGR skall kunna hålla en fortsatt internationell hög standard är den utvecklingen sker i samarbete med alla inblandade aktörer. Gothia Forum har möjlighet att identifiera, besluta och genomföra strategiska utvecklingsinsatser.
 
-# Vad ?r en akt?r? 
+# Vad är en aktör? 
 
-En akt?r ?r organisation eller ett f?retag som vill synas p? Gothia Forums n?tverk av akt?rer. En akt?r kan skapa en profil p? Gothia Forums webbportal d?r de kan beskriva sina tj?nster och sin verksamhet. Med hj?lp av s?ktj?nsten som ?r kopplat till presentationerna i n?tverket skall det bli enklare att hitta olika akt?rer som ?r verksamma inom klinisk forskning/pr?vning. Bes?kare skall f? en ?verblick ?ver vilka resurser som finns tillg?ngliga och snabbt hitta kontaktuppgifter till en akt?r.
+En aktör är organisation eller ett företag som vill synas på Gothia Forums nätverk av aktörer. En aktör kan skapa en profil på Gothia Forums webbportal där de kan beskriva sina tjänster och sin verksamhet. Med hjälp av söktjänsten som är kopplat till presentationerna i nätverket skall det bli enklare att hitta olika aktörer som är verksamma inom klinisk forskning/prövning. Besökare skall få en överblick över vilka resurser som finns tillgängliga och snabbt hitta kontaktuppgifter till en aktör.
 
 # Portlettar 
-Gothia Actors best?r totalt av sex portletar. S?ktj?nst f?r Gothia Forum som best?r av tre portletar. Ut?ver de finns en f?r att skapa upp akt?rer, en f?r att ge en rikare upplevelse av akt?rs presentationen och en i kontrollpanelen f?r att konfigurera vilka artiklar (texter) som skall visas i portletarna och i temat.
+Gothia Actors består totalt av sex portletar. Söktjänst för Gothia Forum som består av tre portletar. Utöver de finns en för att skapa upp aktörer, en för att ge en rikare upplevelse av aktörs presentationen och en i kontrollpanelen för att konfigurera vilka artiklar (texter) som skall visas i portletarna och i temat.
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/menubar.png)
 
 ## Actors Search 
-Denna portlet kalas f?r Actors Search. Denna portlet har funktionen autocomplete p? de taggar som finns p? akt?rs presentationerna. Den visar upp tr?ffra av s?kningen som ett litet "kort" av presentationen. Detta kort ?r en artikel i Liferay med en speciell mall, mer om detta senare.
+Denna portlet kalas för Actors Search. Denna portlet har funktionen autocomplete på de taggar som finns på aktörs presentationerna. Den visar upp träffra av sökningen som ett litet "kort" av presentationen. Detta kort är en artikel i Liferay med en speciell mall, mer om detta senare.
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/actrosSearchmedauto.png)
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/hits.png)
 
 ## Actors Search thin client 
-Det finns en portlet som ligger p? f?rstasidan den har ingen egen funktionalitet f?rutom att att autocompleta p? taggar och skickar vidare s?kningen till Actors Search portleten. Denna portlet kallas f?r Actors Search thin client.
+Det finns en portlet som ligger på förstasidan den har ingen egen funktionalitet förutom att att autocompleta på taggar och skickar vidare sökningen till Actors Search portleten. Denna portlet kallas för Actors Search thin client.
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/frontpagesearch.png)
 
 ## Actors Search Result 
-Den sista portleten va s?ktj?nsten ?r Actors Search Result det den g?r ?r att den visar presentationen av en akt?r. Den visar upp presentationen som ?r en artikel i Liferay med en speciell mall mer om detta senare.   P? presentationen visas de taggar som ?r satt p? akt?ren dessa g?r att klicka p?. D? g?rs en ny s?kning p? denna tagg och tr?ffaran av s?kningen presenteras. Det finns ?ven kontakt uppgifter till den person som ?r ansvarig f?r akt?ren p? presentationen.
+Den sista portleten va söktjänsten är Actors Search Result det den gör är att den visar presentationen av en aktör. Den visar upp presentationen som är en artikel i Liferay med en speciell mall mer om detta senare.   På presentationen visas de taggar som är satt på aktören dessa går att klicka på. Då görs en ny sökning på denna tagg och träffaran av sökningen presenteras. Det finns även kontakt uppgifter till den person som är ansvarig för aktören på presentationen.
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/pressentationactor.png)
 
 ## Actors Form 
-Ut?ver sj?lva s?k-tj?nsten finns det ?ven en portlet f?r att mata in akt?rer i ett formul?r. Denna portlet ?r den st?rsta och mest komplicerade av de sex. Den visas bara n?r man ?r inloggad som en anv?ndare p? en g?md sida som heter _V?r Sida_ med URL:en var-sida. Om man g?r till url f?r _v?r sida_ och inte ?r inloggad skall den vara konfigurerad s? att den inte visas. Om anv?ndaren inte har skapat n?gon presentation uppmanas den till att antingen skapa en eller att ansluta till en befintlig akt?r.
+Utöver själva sök-tjänsten finns det även en portlet för att mata in aktörer i ett formulär. Denna portlet är den största och mest komplicerade av de sex. Den visas bara när man är inloggad som en användare på en gömd sida som heter _Vår Sida_ med URL:en var-sida. Om man går till url för _vår sida_ och inte är inloggad skall den vara konfigurerad så att den inte visas. Om användaren inte har skapat någon presentation uppmanas den till att antingen skapa en eller att ansluta till en befintlig aktör.
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/anlutellerskapa.png)
 
 ### Skapa ny presentation 
 
-Om en anv?ndare v?ljer att skapa en presentation s? kommer denne till ett formul?r d?r den f?r fylla i dess uppgifter. Formul?ret har validering som kontrollerar att de obligatoriska f?lt ?r ifyllda och att telefonnummer ?r giltiga osv. Det finns en Liferay komponent kallad liferay-ui:asset-tags-selector. D?r g?r det skapa nya helt egna taggar. Den autocompletear p? de taggar som redan finns i portalen och det g?r ?ven v?lja bland de som finns in en lista.
+Om en användare väljer att skapa en presentation så kommer denne till ett formulär där den får fylla i dess uppgifter. Formuläret har validering som kontrollerar att de obligatoriska fält är ifyllda och att telefonnummer är giltiga osv. Det finns en Liferay komponent kallad liferay-ui:asset-tags-selector. Där går det skapa nya helt egna taggar. Den autocompletear på de taggar som redan finns i portalen och det går även välja bland de som finns in en lista.
 
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/form.png)
 
-N?r anv?ndaren har klickat vidare s? kommer denne till n?sta steg. Att ladda upp en logotyp till presentationen.  Efter det s? visas en f?rhandsgranskning av presentationen. Det g?r att redigera den igen om det ?r n?got om skall ?ndras. Eller s? g?r det att skicka iv?g den f?r godk?nnande.  N?r den skickas iv?g s? startar ett workflow. Detta inneb?r att den eller de som ?r administrat?rer p? Gothia Forum f?r ett mail om att ett nytt workflow-?rende har kommit. D? kan administrat?ren g? in och granska presentationen som ?r en artikel. Om administrat?ren tycker inneh?llet ser okej ut kan han godk?nna den. Annars kan han avsl? artikeln. Han har ?ven m?jlighet att redigera artikeln och sen godk?nna den. N?r en artikel har blivit godk?nd s? g?r det att hitta och se den i s?ktj?nsten. I dagsl?get skickas inget e-post meddelande till ?garen av akt?rspresentationen. F?r workflowet anv?nder vi kaleo-web som ?r Liferays egna workflow engine. F?r att detta skal fungera m?ste ett wolkflow som heter Singel Approver sl?s p? f?r artiklar i Liferay detta g?rs i kontrollpanelen.
+När användaren har klickat vidare så kommer denne till nästa steg. Att ladda upp en logotyp till presentationen.  Efter det så visas en förhandsgranskning av presentationen. Det går att redigera den igen om det är något om skall ändras. Eller så går det att skicka iväg den för godkännande.  När den skickas iväg så startar ett workflow. Detta innebär att den eller de som är administratörer på Gothia Forum får ett mail om att ett nytt workflow-ärende har kommit. Då kan administratören gå in och granska presentationen som är en artikel. Om administratören tycker innehållet ser okej ut kan han godkänna den. Annars kan han avslå artikeln. Han har även möjlighet att redigera artikeln och sen godkänna den. När en artikel har blivit godkänd så går det att hitta och se den i söktjänsten. I dagsläget skickas inget e-post meddelande till ägaren av aktörspresentationen. För workflowet använder vi kaleo-web som är Liferays egna workflow engine. För att detta skal fungera måste ett wolkflow som heter Singel Approver slås på för artiklar i Liferay detta görs i kontrollpanelen.
 
 ## Show Similar Actors 
-Det finns en portlet f?r att visa liknande akt?rer. Denna portlet skall finnas p? samma sida som Actors Search Result portleten. Det den g?r ?r att den visar akt?rer som har en likhet med den akt?r som f?r tillf?llet visas i Actors Search Result portleten. Detta g?r den genom att Actors Search Result portleten skickar taggarna f?r akt?ren men public render parameters. Som l?ses in av Show Similar Actors som g?r en s?kning mot Solr och f?r d?r igenom en akt?rer att visa. 
+Det finns en portlet för att visa liknande aktörer. Denna portlet skall finnas på samma sida som Actors Search Result portleten. Det den gör är att den visar aktörer som har en likhet med den aktör som för tillfället visas i Actors Search Result portleten. Detta gör den genom att Actors Search Result portleten skickar taggarna för aktören men public render parameters. Som läses in av Show Similar Actors som gör en sökning mot Solr och får där igenom en aktörer att visa. 
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/liknande.png)
 
 ## Settings 
-Denna portlets funktion ?r att konfigurera vilka artiklar som ska visas p? olika vyer i portletarna i Gothia Actors projektet. ?ven i temat finns det artiklar som g?r att konfigurera p? detta s?tt. Anledning till att det ?r byggt s? h?r ?r att det ska g? att byta de texter som visas p? ett enkelt s?tt. Genom att byta ID:t till ett annat s? kan texterna enkelt ?ndras. Den anv?nder n?got som kallas f?r expando f?lt i Liferay. Expando f?lten ?r satta p? gruppen f?r gothiaforum.com. Sen plockas ID:t till artikeln upp genom dessa expando f?lt p? de st?llen d?r artikeln ska visa. Det finns tre s?dana konfigurerbara  artiklar i Actors Search en som alltid visas en som bara visas n?r ingen s?kning ?r gjord och en n?r s?kningen inte ger n?gra tr?ffar.
+Denna portlets funktion är att konfigurera vilka artiklar som ska visas på olika vyer i portletarna i Gothia Actors projektet. Även i temat finns det artiklar som går att konfigurera på detta sätt. Anledning till att det är byggt så här är att det ska gå att byta de texter som visas på ett enkelt sätt. Genom att byta ID:t till ett annat så kan texterna enkelt ändras. Den använder något som kallas för expando fält i Liferay. Expando fälten är satta på gruppen för gothiaforum.com. Sen plockas ID:t till artikeln upp genom dessa expando fält på de ställen där artikeln ska visa. Det finns tre sådana konfigurerbara  artiklar i Actors Search en som alltid visas en som bara visas när ingen sökning är gjord och en när sökningen inte ger några träffar.
 
 # Arkitektur av Gothia Actors 
 
-## S?ktj?nsten och Workflow 
+## Söktjänsten och Workflow 
 
 ### Solr 
-Solr-web ?r en integration mellan Solr och Liferay. Gothia Actors anv?nder Solr-web genom Liferay. F?r att g?ra s?kfr?gor mot Solr (f?r mer om Solr se http://lucene.apache.org/solr/ ). F?r att anv?nda solr i Liferay beh?vs war filen f?r Solr-web deployas in och ange adressen till Solr server. D? ers?tts standard s?kmotorn i Liferay mot Solr.  F?r att g?ra s?kningar mot solr ?r det bara att anv?nda Liferays vanliga api f?r s?kningar. Solr-web ser ?ven till att all data som skall vara s?kbar indexeras i Solrs index. War filen f?r Solr-web finns p? Liferays kundzon att h?mta. Detta kan bara de som ?r registrerade kunder hos Liferay g?ra.
+Solr-web är en integration mellan Solr och Liferay. Gothia Actors använder Solr-web genom Liferay. För att göra sökfrågor mot Solr (för mer om Solr se http://lucene.apache.org/solr/ ). För att använda solr i Liferay behövs war filen för Solr-web deployas in och ange adressen till Solr server. Då ersätts standard sökmotorn i Liferay mot Solr.  För att göra sökningar mot solr är det bara att använda Liferays vanliga api för sökningar. Solr-web ser även till att all data som skall vara sökbar indexeras i Solrs index. War filen för Solr-web finns på Liferays kundzon att hämta. Detta kan bara de som är registrerade kunder hos Liferay göra.
 
 ### Kaleo  
-Kaleo  ?r Liferays egna workflow engine. Som ocks? denna g?r att finna p? Liferays kundzon som en .war fil. I detta projekt anv?nds den f?r att f? workflow hantering p? artiklar. S? att n?r en artikel har skapats s? g?r den inte direkt att publicera. Den m?ste f?rst godk?nnas genom en arbetsfl?de av en administrat?r. F?rst n?r den har blivit godk?nd s? blir den synlig f?r bes?karna genom s?ktj?nsten.
+Kaleo  är Liferays egna workflow engine. Som också denna går att finna på Liferays kundzon som en .war fil. I detta projekt används den för att få workflow hantering på artiklar. Så att när en artikel har skapats så går den inte direkt att publicera. Den måste först godkännas genom en arbetsflöde av en administratör. Först när den har blivit godkänd så blir den synlig för besökarna genom söktjänsten.
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/gothia-actors.png)
 
-## En akt?rs uppbyggnad 
-En akt?r best?r av flera av Liferays standard entiteter. En akt?r har en organisation d?r anv?ndaren ?r medlem av organisationen. Organisationen kan ha flera medlemmar om det ?r fler anv?ndare som har anslutit sig till akt?ren.  
+## En aktörs uppbyggnad 
+En aktör består av flera av Liferays standard entiteter. En aktör har en organisation där användaren är medlem av organisationen. Organisationen kan ha flera medlemmar om det är fler användare som har anslutit sig till aktören.  
 
 ![](http://gothia-forum-actors.googlecode.com/svn/wiki/images/actor.png)
 
 # Artiklar, strukturer och mallar i Liferay 
-Efter som att en presentation av en akt?r ?r en artikel i Liferay kan den visas p? m?nga olika s?tt p? olika platser i portalen beroende p? vilken mall vi v?ljer att visa den med. Som n?r vi visar s?ktr?ffarna (dom sm? r?da korten) s? anv?nds en mall  GF_ACTOR_LIST och n?r vi visar presentationen s? anv?nds en annan mall GF_ACTOR_TEMPLATE.  Det finns ?ven en mall som heter GF_MORE_LIKE_THIS och den anv?nds n?r liknande akt?rer visas. 
-Strukturer i Liferay ?r de f?lt som finns i en artikel. Artiklar och mallar ?r kopplade till strukturer. F?r att alla artiklar som anv?nds f?r att presentera en akt?r anv?nds struktur GF_SERVICE.
+Efter som att en presentation av en aktör är en artikel i Liferay kan den visas på många olika sätt på olika platser i portalen beroende på vilken mall vi väljer att visa den med. Som när vi visar sökträffarna (dom små röda korten) så används en mall  GF_ACTOR_LIST och när vi visar presentationen så används en annan mall GF_ACTOR_TEMPLATE.  Det finns även en mall som heter GF_MORE_LIKE_THIS och den används när liknande aktörer visas. 
+Strukturer i Liferay är de fält som finns i en artikel. Artiklar och mallar är kopplade till strukturer. För att alla artiklar som används för att presentera en aktör används struktur GF_SERVICE.
 
 
-# Instruktioner f?r att s?tta upp Gothia Actros 
+# Instruktioner för att sätta upp Gothia Actros 
 
-## S?tta upp Liferay med Tomcat 
+## Sätta upp Liferay med Tomcat 
 
-F?r att s?tta upp Liferay f?lj l?nken nedan. 
+För att sätta upp Liferay följ länken nedan. 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmilo_Portlet)
 
 ## Bygga Gothia Actors 
-F?r att bygga gothia s? anv?nds maven f?r mer om detta se 
+För att bygga gothia så används maven för mer om detta se 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/Anvisningar_Utvecklingsmiljo#Bygg_och_skapa_eclipse-projektfiler_f%C3%B6r_systemet)
 
-## Produktionss?tta Portlets  
+## Produktionssätta Portlets  
 
-Hela Gothia Forum projektet best?r totalt av 9 stycken war filer inklusive denna f?r Gothia Actors.
+Hela Gothia Forum projektet består totalt av 9 stycken war filer inklusive denna för Gothia Actors.
 
   * Gothia Actors
   * Gothia Theme (CSS markup)
@@ -153,6 +153,6 @@ Hela Gothia Forum projektet best?r totalt av 9 stycken war filer inklusive denna
   * Hotell Liferay Hooks
   * Web Form Portlet
 
-## ?vrigt 
+## Övrigt 
 
-Kan vara bra att k?nna till https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/regler_och_riktlinjer
+Kan vara bra att känna till https://github.com/Vastra-Gotalandsregionen/oppna-program/wiki/regler_och_riktlinjer
